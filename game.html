@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena Live | MathArena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="game">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">⚡ Math<span>Arena</span></a>
+    <div class="nav-meta">
+      <span class="pill-tag" id="game-grade-badge">Grade 1</span>
+      <a href="setup.html" class="btn btn-ghost btn-sm">Exit Match</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="game-screen">
+      <div class="scoreboard" id="scoreboard"></div>
+
+      <div class="glass-panel question-card">
+        <div class="question-top">
+          <div class="question-badges">
+            <span class="pill-tag" id="game-progress">Question 1 / 10</span>
+            <span class="pill-tag" id="question-lesson">Unit 1</span>
+            <span class="pill-tag" id="question-difficulty">Medium</span>
+          </div>
+          <div class="timer-pill">⏱ <strong id="timer-display">25</strong>s</div>
+        </div>
+
+        <div class="timer-track">
+          <div class="timer-fill" id="timer-bar"></div>
+        </div>
+
+        <h2 class="question-text" id="question-text">Loading question...</h2>
+
+        <div class="options-grid" id="options-grid"></div>
+
+        <div class="feedback-box hidden" id="feedback-box">
+          <strong id="feedback-title"></strong>
+          <p id="feedback-explanation"></p>
+          <button type="button" class="btn btn-primary" id="next-btn">Next Question →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

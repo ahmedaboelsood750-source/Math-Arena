@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Match Results | MathArena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="result">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">⚡ Math<span>Arena</span></a>
+    <div class="nav-meta">
+      <span class="pill-tag" id="result-grade-badge">Grade 1</span>
+      <div class="highscore-pill">🏆 High Score: <strong id="nav-highscore">0</strong></div>
+      <a href="index.html" class="btn btn-ghost btn-sm">Home</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="glass-panel result-card">
+      <span class="eyebrow">Match Complete</span>
+      <h1 id="result-title">Great Job!</h1>
+      <p id="result-subtitle" class="result-subtitle"></p>
+
+      <div class="final-scoreboard" id="final-scoreboard"></div>
+
+      <div class="hero-actions">
+        <a href="game.html" class="btn btn-primary btn-lg">Play Again 🔄</a>
+        <a href="setup.html" class="btn btn-ghost btn-lg">Change Settings</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

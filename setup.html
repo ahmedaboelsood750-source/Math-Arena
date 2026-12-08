@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setup Match | MathArena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="setup">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">⚡ Math<span>Arena</span></a>
+    <div class="nav-meta">
+      <div class="highscore-pill">🏆 High Score: <strong id="nav-highscore">0</strong></div>
+      <a href="index.html" class="btn btn-ghost btn-sm">← Back Home</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <form class="glass-panel setup-card" id="setup-form">
+      <div class="setup-header">
+        <h1>Configure Your Match</h1>
+        <p>Select your grade, mode, units, and timer to launch the arena.</p>
+      </div>
+
+      <div class="form-section">
+        <span class="section-label">Academic Grade</span>
+        <div class="mode-selector">
+          <button type="button" class="mode-card active" data-grade="grade1" id="grade1-btn">
+            <span class="mode-icon">1️⃣</span>
+            <div>
+              <strong>Grade 1</strong>
+              <small>Ratio, Angles &amp; Complex Numbers</small>
+            </div>
+          </button>
+
+          <button type="button" class="mode-card" data-grade="grade2" id="grade2-btn">
+            <span class="mode-icon">2️⃣</span>
+            <div>
+              <strong>Grade 2</strong>
+              <small>Second Year Pure Math Bank</small>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <span class="section-label">Game Mode</span>
+        <div class="mode-selector">
+          <button type="button" class="mode-card active" data-mode="solo" id="solo-btn">
+            <span class="mode-icon">👤</span>
+            <div>
+              <strong>Solo Mode</strong>
+              <small>Beat your personal high score</small>
+            </div>
+          </button>
+
+          <button type="button" class="mode-card" data-mode="teams" id="teams-btn">
+            <span class="mode-icon">👥</span>
+            <div>
+              <strong>Teams Mode</strong>
+              <small>Compete turn-by-turn with classmates</small>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="form-section" id="solo-name-group">
+        <label class="section-label" for="solo-name-input">Player Name</label>
+        <input type="text" id="solo-name-input" class="input-field" placeholder="Enter your name" value="Player 1" />
+      </div>
+
+      <div class="form-section hidden" id="teams-config-group">
+        <label class="section-label" for="team-count-select">Number of Teams</label>
+        <select id="team-count-select" class="input-field">
+          <option value="2">2 Teams</option>
+          <option value="3">3 Teams</option>
+          <option value="4">4 Teams</option>
+        </select>
+        <div id="team-names-container" class="team-names-grid"></div>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-section">
+          <label class="section-label" for="unit-select">Unit / Topic</label>
+          <select id="unit-select" class="input-field"></select>
+        </div>
+
+        <div class="form-section">
+          <label class="section-label" for="difficulty-select">Difficulty</label>
+          <select id="difficulty-select" class="input-field">
+            <option value="mixed">Mixed</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+
+        <div class="form-section">
+          <label class="section-label" for="count-select">Questions</label>
+          <select id="count-select" class="input-field">
+            <option value="5">5 Questions</option>
+            <option value="8">8 Questions</option>
+            <option value="10" selected>10 Questions</option>
+            <option value="15">15 Questions</option>
+          </select>
+        </div>
+
+        <div class="form-section">
+          <label class="section-label" for="timer-select">Timer per Question</label>
+          <select id="timer-select" class="input-field">
+            <option value="15">15 Seconds</option>
+            <option value="25" selected>25 Seconds</option>
+            <option value="45">45 Seconds</option>
+            <option value="60">60 Seconds</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg btn-block">Launch Arena ⚡</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

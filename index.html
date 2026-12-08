@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure Math Arena | Grade 1 &amp; Grade 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">⚡ Math<span>Arena</span></a>
+    <div class="nav-meta">
+      <span class="pill-tag">Grade 1 &amp; Grade 2 • 1st Term</span>
+      <div class="highscore-pill">🏆 High Score: <strong id="nav-highscore">0</strong></div>
+      <button type="button" class="btn btn-ghost btn-sm" id="open-rules-btn">Rules</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="glass-panel hero-card">
+      <span class="eyebrow">Applied Technology Schools • Pure Mathematics</span>
+      <h1 class="hero-title">Master First Term Math in <span>Competitive Arena</span></h1>
+      <p class="hero-subtitle">
+        Choose Grade 1 or Grade 2 and challenge yourself solo or with classmates across Ratio &amp; Similarity, Angles &amp; Sectors, Complex Numbers, and Grade 2 curriculum topics.
+      </p>
+      <div class="hero-actions">
+        <a href="setup.html" class="btn btn-primary btn-lg">Start Challenge 🚀</a>
+        <button type="button" class="btn btn-ghost btn-lg" id="hero-rules-btn">How to Play</button>
+      </div>
+    </section>
+
+    <section class="curriculum-section">
+      <h2 class="section-heading">Curriculum Coverage</h2>
+      <div class="curriculum-grid">
+        <div class="unit-box glass-panel">
+          <div class="unit-header">
+            <span class="unit-badge unit-ratio">GRADE 1 • UNIT 1</span>
+            <h3>Ratio, Variation &amp; Similarity</h3>
+          </div>
+          <ul>
+            <li>Continued proportion &amp; ratio properties</li>
+            <li>Direct and inverse variation</li>
+            <li>Similar polygons &amp; triangles</li>
+          </ul>
+        </div>
+
+        <div class="unit-box glass-panel">
+          <div class="unit-header">
+            <span class="unit-badge unit-angles">GRADE 1 • UNIT 2</span>
+            <h3>Angles, Radians &amp; Sectors</h3>
+          </div>
+          <ul>
+            <li>Degree &amp; radian conversions</li>
+            <li>Arc length &amp; area of circular sector</li>
+            <li>Directed angles &amp; quadrants</li>
+          </ul>
+        </div>
+
+        <div class="unit-box glass-panel">
+          <div class="unit-header">
+            <span class="unit-badge unit-complex">GRADE 1 • UNIT 3</span>
+            <h3>Complex Numbers &amp; Quadratics</h3>
+          </div>
+          <ul>
+            <li>Powers of imaginary unit i</li>
+            <li>Operations on complex numbers</li>
+            <li>Discriminant &amp; roots of quadratic equations</li>
+          </ul>
+        </div>
+
+        <div class="unit-box glass-panel">
+          <div class="unit-header">
+            <span class="unit-badge unit-g2">GRADE 2</span>
+            <h3>Second Year Topics</h3>
+          </div>
+          <ul>
+            <li>Trigonometric Identities &amp; Equations</li>
+            <li>Sine &amp; Cosine Rules</li>
+            <li>Sequences, Series &amp; Matrices</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-overlay hidden" id="rules-modal">
+    <div class="glass-panel modal-card">
+      <div class="modal-header">
+        <h3>Arena Rules</h3>
+        <button type="button" class="btn btn-ghost btn-sm" id="close-rules-btn">✕</button>
+      </div>
+      <ul class="rules-list">
+        <li>Choose your academic grade (<strong>Grade 1</strong> or <strong>Grade 2</strong>) before starting.</li>
+        <li>Play <strong>Solo</strong> to beat your high score or <strong>Teams</strong> to compete turn-by-turn.</li>
+        <li>Each correct answer awards <strong>+100 points</strong> plus a speed bonus based on remaining time.</li>
+        <li>Read the short math explanation after every question to sharpen your skills.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
